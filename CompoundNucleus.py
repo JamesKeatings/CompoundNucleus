@@ -74,7 +74,7 @@ print("  2 - Stable and radioactive beams")
 print("  3 - Radioactive beam species")
 beam_choice = input("Select beam type (1/2/3): ").strip()
 
-# ── OPTION 1 & 2: original behaviour ────────────────────────────────────────
+# ── OPTION 1 & 2: ORIGINAL MODE ────────────────────────────────────────
 if beam_choice in ("1", "2"):
 
     if beam_choice == "1":
@@ -114,7 +114,7 @@ if beam_choice in ("1", "2"):
     else:
         print("No pairs found with the given criteria.")
 
-# ── OPTION 3: radioactive beam species ──────────────────────────────────────
+# ── OPTION 3: SPECIFIC ION MODE ──────────────────────────────────────
 elif beam_choice == "3":
 
     # GET RADIOACTIVE BEAM NUCLEUS
